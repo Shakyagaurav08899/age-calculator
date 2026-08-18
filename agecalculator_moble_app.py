@@ -50,5 +50,17 @@ if st.button("Calculate Age 🚀", type="primary"):
 
         st.success(f"🎉 Aapki Umar: *{years} Saal, {months} Mahine, {days} Din* hai!")
 
+# 1. शेयर लिंक का बटन (Calculator के नीचे दिखेगा)
+st.write("---")  # हल्की लाइन खींचने के लिए
+st.link_button("📲 Share / Copy App Link", "https://age-calculator-shakya.streamlit.app/")
+
+# 2. स्टार रेटिंग (Feedback) का ऑप्शन
+st.write("---")
+st.subheader("⭐ Rate this App / रेटिंग दें")
+rating = st.feedback("stars")
+
+if rating is not None:
+    st.success(f"रेटिंग देने के लिए धन्यवाद! आपने हमें {rating + 1} ⭐ दिए।")
+
 st.divider()
 st.caption("Created by: Gaurav Shakya Jyonta")
