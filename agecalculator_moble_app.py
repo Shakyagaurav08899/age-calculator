@@ -49,18 +49,41 @@ if st.button("Calculate Age 🚀", type="primary"):
             months += 12
 
         st.success(f"🎉 Aapki Umar: *{years} Saal, {months} Mahine, {days} Din* hai!")
-
-# 1. शेयर लिंक का बटन (Calculator के नीचे दिखेगा)
-st.write("---")  # हल्की लाइन खींचने के लिए
-st.link_button("📲 Share / Copy App Link", "https://age-calculator-shakya.streamlit.app/")
-
-# 2. स्टार रेटिंग (Feedback) का ऑप्शन
+       
 st.write("---")
-st.subheader("⭐ Rate this App / रेटिंग दें")
-rating = st.feedback("stars")
+share_html = """
+    <div style="text-align: center; margin-top: 10px;">
+        <button onclick="shareApp()" style="
+            background-color: #ff4b4b; 
+            color: white; 
+            border: none; 
+            padding: 10px 20px; 
+            font-size: 16px; 
+            border-radius: 8px; 
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;">
+            📲 Share / Copy App Link
+        </button>
+    </div>
 
-if rating is not None:
-    st.success(f"रेटिंग देने के लिए धन्यवाद! आपने हमें {rating + 1} ⭐ दिए।")
+    <script>
+    function shareApp() {
+        const shareData = {
+            title: 'Age Calculator',
+            text: 'Apni birthdate daal kar apni sahi umar jaanein!',
+            url: 'https://age-calculator-shakya.streamlit.app/'
+        };
+        if (navigator.share) {
+            navigator.share(shareData);
+        } else {
+            navigator.clipboard.writeText(shareData.url);
+            alert("Link copied to clipboard!");
+        }
+    }
+    </script>
+"""
+st.components.v1.html(share_html, height=70)
 
 st.divider()
 st.caption("Created by: Gaurav Shakya Jyonta")
