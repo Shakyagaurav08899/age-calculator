@@ -1,10 +1,22 @@
 import streamlit as st
 from datetime import datetime
 import calendar
-st.set_page_config(page_title="Age Calculator", page_icon="🎂", layout="centered")
-import streamlit as st
 
-st.set_page_config(page_title="Age Calculator", page_icon="🎂", layout="centered")
+st.set_page_config(
+    page_title="Age Calculator - Sahi Umar Janein",
+    page_icon="🎂",
+    layout="centered",
+    initial_sidebar_state="collapsed"
+)
+
+# Google Search Engine Optimization (SEO) के लिए Meta Tags
+st.markdown("""
+    <head>
+        <meta name="description" content="Age Calculator App: Apni birthdate daal kar apni sahi umar saal, mahino aur dino mein jaanein. Simple and fast age calculator.">
+        <meta name="keywords" content="Age Calculator, Age Calculator Online, Umar Kaise Nikale, Age Calculator Shakya">
+        <meta name="author" content="Gaurav Shakya">
+    </head>
+""", unsafe_allow_html=True)
 
 hide_elements = """
     <style>
