@@ -72,7 +72,7 @@ share_html = """
         const shareData = {
             title: 'Age Calculator',
             text: 'Apni birthdate daal kar apni sahi umar jaanein!',
-            url: 'https://age-calculator-shakya.streamlit.app/'
+            url: 'https://agecalculatorshakya.streamlit.app/'
         };
         if (navigator.share) {
             navigator.share(shareData);
