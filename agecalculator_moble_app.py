@@ -2,16 +2,17 @@ import streamlit as st
 from datetime import datetime
 import calendar
 st.set_page_config(page_title="Age Calculator", page_icon="🎂", layout="centered")
+import streamlit as st
+
+st.set_page_config(page_title="Age Calculator", page_icon="🎂", layout="centered")
 
 hide_elements = """
     <style>
-    #MainMenu {visibility: hidden;}
+    /* केवल नीचे के Streamlit वॉटरमार्क और बैज को छिपाने के लिए */
     footer {visibility: hidden;}
-    header {visibility: hidden;}
     [data-testid="stStatusWidget"] {display: none !important;}
     [data-testid="stDecoration"] {display: none !important;}
     div[class*="viewerBadge"] {display: none !important;}
-    .stAppDeployButton {display: none !important;}
     </style>
 """
 st.markdown(hide_elements, unsafe_allow_html=True)
