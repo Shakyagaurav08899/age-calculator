@@ -1,8 +1,20 @@
 import streamlit as st
 from datetime import datetime
 import calendar
-
 st.set_page_config(page_title="Age Calculator", page_icon="🎂", layout="centered")
+
+hide_elements = """
+    <style>
+    #MainMenu {visibility: hidden;}
+    footer {visibility: hidden;}
+    header {visibility: hidden;}
+    [data-testid="stStatusWidget"] {display: none !important;}
+    [data-testid="stDecoration"] {display: none !important;}
+    div[class*="viewerBadge"] {display: none !important;}
+    .stAppDeployButton {display: none !important;}
+    </style>
+"""
+st.markdown(hide_elements, unsafe_allow_html=True)
 
 st.title("🎂 Age Calculator")
 st.markdown("Apni birthdate daal kar apni sahi umar saal, mahino aur dino me janein.")
